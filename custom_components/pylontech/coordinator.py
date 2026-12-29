@@ -129,7 +129,7 @@ def _device(info: InfoCommand) -> DeviceInfo:
     )
 
 
-def _unit_device(info: InfoCommand, idx: int, bmu: str) -> DeviceInfo:
+def _unit_device(info: InfoCommand, idx: int, bmu: str, via_device_id: str | None) -> DeviceInfo:
     return DeviceInfo(
         identifiers={(DOMAIN, bmu)},
         name=f"Pylontech BMU #{idx}",
