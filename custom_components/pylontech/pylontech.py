@@ -165,7 +165,6 @@ class Voltage(Sensor):
         so the value starts after first ":" character.
         """
         clean_source = source.replace("(Y)", "").replace("(N)", "")
-        
         self.set(source[source.index(":") + 1 :], divider)
         return self
 
